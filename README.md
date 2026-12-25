@@ -24,10 +24,10 @@ The benchmark registers 11 dataset subsets from seven studies. The same Adamson 
 
 ## Model sources
 
-`baseline_model/` contains the source snapshots. Each directory under `run_baseline/` contains the benchmark adapter, configuration, and task entry points. The task columns show which entry points are present. The [shared evaluation roster](evaluate/common.py) includes the ten methods with public sources below. A local [PDAttn implementation](baseline_model/PDAttn-main/README.md) has single-gene and combination runners for development.
+`baseline_model/` contains the source snapshots. Each directory under `run_baseline/` contains the benchmark adapter, configuration, and task entry points. The task columns show which entry points are present. The shared evaluation roster includes the ten methods with public sources below. [Evaluation roster](evaluate/common.py)
 
 | Model | Upstream source | Local source snapshot | Single gene | Combination | Cell-line transfer | Adamson libraries |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |
 | biolord | [nitzanlab/biolord](https://github.com/nitzanlab/biolord) | `biolord-main` | ✓ | ✓ |  | ✓ |
 | GEARS | [snap-stanford/GEARS](https://github.com/snap-stanford/GEARS) | `GEARS-master` | ✓ | ✓ |  | ✓ |
 | LPM | [perturblib/perturblib](https://github.com/perturblib/perturblib) | `perturblib-main` | ✓ | ✓ |  | ✓ |
@@ -96,4 +96,4 @@ Model adapters export prediction archives under `run_baseline/<model>/result/<ta
 
 ## Citation
 
-The formal citation for the review and its accompanying benchmark will be added after manuscript acceptance. The data accessions and upstream source links above identify the third-party resources used by the benchmark.
+The formal citation for the manuscript and its accompanying benchmark will be added after acceptance. The data accessions and upstream source links above identify the third-party resources used by the benchmark.
