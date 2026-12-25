@@ -1,0 +1,38 @@
+{
+  "environment_prefix": "state/state310",
+  "detach_on_disconnect": true,
+  "reuse_file_hashes": true,
+  "official_overrides": {
+    "training": {
+      "max_steps": 120000,
+      "batch_size": 64,
+      "val_freq": 4000,
+      "ckpt_every_n_steps": 4000,
+      "lr": 0.0001
+    },
+    "data": {
+      "kwargs": {
+        "embed_key": "X_hvg",
+        "output_space": "gene",
+        "num_workers": 36
+      }
+    },
+    "model": {
+      "kwargs": {
+        "gene_decoder_bool": false,
+        "cell_set_len": 32,
+        "hidden_dim": 128,
+        "batch_encoder": true,
+        "transformer_backbone_kwargs": {
+          "intermediate_size": 3072,
+          "num_hidden_layers": 8,
+          "num_attention_heads": 2,
+          "num_key_value_heads": 2,
+          "head_dim": 64
+        }
+      }
+    }
+  },
+  "precision": "32-true",
+  "input_chunk_rows": 2048
+}

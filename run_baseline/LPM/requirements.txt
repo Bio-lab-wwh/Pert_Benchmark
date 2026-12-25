@@ -1,0 +1,7 @@
+# Keep the existing GPU-compatible Torch build. The adapter executes the native
+# Torch core directly; installing perturb_lib/Polars/Lightning is not required.
+torch>=2.1
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+anndata>=0.9

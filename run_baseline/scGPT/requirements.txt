@@ -1,0 +1,8 @@
+# Use the existing GPU-compatible Torch build. No torchtext, scvi or flash-attn
+# installation is required: the vendored generator uses native Torch SDPA.
+torch>=2.3
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+anndata>=0.9
+tqdm>=4.64

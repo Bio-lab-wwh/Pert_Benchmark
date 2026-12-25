@@ -1,0 +1,17 @@
+{
+  "sources": ["esm2", "ncbi_text", "string_space", "depmap_gene_effect", "context_text", "perturbation_text"],
+  "official_overrides": {
+    "data": {"num_workers": 0},
+    "trainer": {"devices": 1, "num_nodes": 1, "accumulate_grad_batches": 8},
+    "logger": {"enabled": false}
+  },
+  "context_aliases": {},
+  "missing_gene_text": "zero",
+  "prepare_workers": 36,
+  "prepare_checkpoint_rows": 64,
+  "prepare_control_cache_mb": 128,
+  "reuse_file_hashes": true,
+  "detach_on_disconnect": true,
+  "de_gene_chunk": 128,
+  "max_rank_elements": 2000000
+}

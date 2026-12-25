@@ -1,0 +1,8 @@
+# Core API version used by the adapter; supports Python >=3.9.
+# Retain the existing CUDA-compatible torch installation.
+scvi-tools==1.1.6
+# scvi 1.1 imports the legacy JAX/Flax APIs even for this Torch-only model.
+# Plain jaxlib is CPU-only; biolord training still uses the existing CUDA Torch.
+jax==0.4.30
+jaxlib==0.4.30
+flax==0.8.5

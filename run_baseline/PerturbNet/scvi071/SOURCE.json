@@ -1,0 +1,28 @@
+{
+  "version": "0.7.1",
+  "url": "https://files.pythonhosted.org/packages/ce/1d/4b04b6f350d75cca6fa47cd27c6cddd6ec945becf4db1e918f2b561a45cd/scvi_tools-0.7.1-py3-none-any.whl",
+  "wheel_sha256": "f5a4df6d602353128e8f26d9b993b261ae3d310a8875c0ad20e23cd805f384fa",
+  "adaptation": "Only the absolute distributions import in modules/vae.py is made relative. No numerical code changed.",
+  "files": {
+    "scvi/core/distributions/__init__.py": {
+      "original_sha256": "3f10a810593d34292d7bac78295905eb39dc2694653f77639dfd5ac98e2ecf76",
+      "local_sha256": "d2348044bc1e7719c5be45dbac443dff3dd76aed02f82a68f049d83faaac73df"
+    },
+    "scvi/core/distributions/_negative_binomial.py": {
+      "original_sha256": "5fab548d116380092def72058f780bf1225ee378e4e8cf48e73d74bdd6743218",
+      "local_sha256": "f3c48f4d983e16b2a4437dd697783777c390307318c41f23291e835166184a41"
+    },
+    "scvi/core/modules/_base/__init__.py": {
+      "original_sha256": "45427252da8badf04213a11457940a605be5f6511c25caa8907cecc1aece4a23",
+      "local_sha256": "53437871ce47e5528bb81d3f2ec31772b2b02a819076022d1bd4a318fd46e72f"
+    },
+    "scvi/core/modules/utils.py": {
+      "original_sha256": "0f766117f673b6887329af1b455582d47191df9b72a69fd8c9b7509311f414b8",
+      "local_sha256": "aeacafe591aa6b08f3af9381f60ffcd772c4ab67c3303fb770bad1c3a722f904"
+    },
+    "scvi/core/modules/vae.py": {
+      "original_sha256": "db3136ebcd7737528f5e8110dd70b1e6f8e4cc69fcb8c700f034ad1b2eb77d27",
+      "local_sha256": "5fa68b084ab18a80421b0f5e94618639843c28addd8f2c38b441a5ff34c161bf"
+    }
+  }
+}
