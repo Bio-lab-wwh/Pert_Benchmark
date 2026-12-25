@@ -1,0 +1,9 @@
+{
+  "endpoints": ["https://hf-mirror.com", "https://huggingface.co"],
+  "proxy": null,
+  "timeout": 20,
+  "retries": 3,
+  "workers": 4,
+  "chunk_mib": 8,
+  "request_file": null
+}
